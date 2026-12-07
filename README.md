@@ -1307,6 +1307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/sj1815/leetcode-questions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sj1815/leetcode-questions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/sj1815/leetcode-questions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sj1815/leetcode-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1214-two-sum-bsts](https://github.com/sj1815/leetcode-questions/tree/master/1214-two-sum-bsts) |
 | [1236-web-crawler](https://github.com/sj1815/leetcode-questions/tree/master/1236-web-crawler) |
 | [1254-number-of-closed-islands](https://github.com/sj1815/leetcode-questions/tree/master/1254-number-of-closed-islands) |
@@ -1393,6 +1394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1096-brace-expansion-ii](https://github.com/sj1815/leetcode-questions/tree/master/1096-brace-expansion-ii) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sj1815/leetcode-questions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/sj1815/leetcode-questions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sj1815/leetcode-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1236-web-crawler](https://github.com/sj1815/leetcode-questions/tree/master/1236-web-crawler) |
 | [1254-number-of-closed-islands](https://github.com/sj1815/leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [1257-smallest-common-region](https://github.com/sj1815/leetcode-questions/tree/master/1257-smallest-common-region) |
@@ -2082,6 +2084,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/sj1815/leetcode-questions/tree/master/0207-course-schedule) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sj1815/leetcode-questions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/sj1815/leetcode-questions/tree/master/1059-all-paths-from-source-lead-to-destination) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sj1815/leetcode-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sj1815/leetcode-questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3620-network-recovery-pathways](https://github.com/sj1815/leetcode-questions/tree/master/3620-network-recovery-pathways) |
 ## Shortest Path
@@ -2800,6 +2803,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sj1815/leetcode-questions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0499-the-maze-iii](https://github.com/sj1815/leetcode-questions/tree/master/0499-the-maze-iii) |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/sj1815/leetcode-questions/tree/master/1059-all-paths-from-source-lead-to-destination) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sj1815/leetcode-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/sj1815/leetcode-questions/tree/master/2076-process-restricted-friend-requests) |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/sj1815/leetcode-questions/tree/master/2093-minimum-cost-to-reach-city-with-discounts) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sj1815/leetcode-questions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -2949,4 +2953,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/sj1815/leetcode-questions/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sj1815/leetcode-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
