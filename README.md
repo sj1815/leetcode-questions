@@ -2890,6 +2890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0499-the-maze-iii](https://github.com/sj1815/leetcode-questions/tree/master/0499-the-maze-iii) |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/sj1815/leetcode-questions/tree/master/1059-all-paths-from-source-lead-to-destination) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sj1815/leetcode-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/sj1815/leetcode-questions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/sj1815/leetcode-questions/tree/master/2076-process-restricted-friend-requests) |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/sj1815/leetcode-questions/tree/master/2093-minimum-cost-to-reach-city-with-discounts) |
 | [2473-minimum-cost-to-buy-apples](https://github.com/sj1815/leetcode-questions/tree/master/2473-minimum-cost-to-buy-apples) |
